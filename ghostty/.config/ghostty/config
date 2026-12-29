@@ -49,3 +49,4 @@ theme= Gruvbox Material Dark
 # resize-overlay-duration = 4s 200ms
 keybind = shift+enter=text:\x1b\r
 background-opacity = 0.9
+async-backend = epoll

@@ -14,3 +14,6 @@ function fish_greeting
 end
 starship init fish | source
 
+
+# opencode
+fish_add_path /home/oni/.opencode/bin
