@@ -1,0 +1,43 @@
+{
+  "dankTimeLog": {
+    "enabled": true,
+    "presets": [
+      {
+        "presetId": "work",
+        "displayName": "Work",
+        "iconName": "work",
+        "colorHex": "",
+        "isArchived": false
+      },
+      {
+        "presetId": "study",
+        "displayName": "Study",
+        "iconName": "school",
+        "colorHex": "",
+        "isArchived": false
+      },
+      {
+        "presetId": "p4",
+        "displayName": "p4",
+        "iconName": "label",
+        "colorHex": "",
+        "isArchived": false
+      },
+      {
+        "presetId": "other-stuff",
+        "displayName": "other stuff",
+        "iconName": "label",
+        "colorHex": "",
+        "isArchived": false
+      },
+      {
+        "presetId": "tom-s-ba",
+        "displayName": "tom's ba",
+        "iconName": "label",
+        "colorHex": "",
+        "isArchived": false
+      }
+    ],
+    "chartRange": "today"
+  }
+}

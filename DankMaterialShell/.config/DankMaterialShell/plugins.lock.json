@@ -1,0 +1,9 @@
+{
+  "lockfileVersion": 1,
+  "plugins": {
+    "dankTimeLog": {
+      "repo": "https://github.com/bash-win/DankTimeLog",
+      "commit": "cb6430e4f767699c6c5eeb68881d3f619dc227d4"
+    }
+  }
+}
